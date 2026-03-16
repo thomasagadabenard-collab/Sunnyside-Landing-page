@@ -168,14 +168,13 @@ header{
 }
 
 
-.four-two{
-    background-image: url(images/mobile/image-photography.jpg);
+.four-img-container{
     width: 100%;
-    min-height: 600px;    
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
     position: relative;
+}
+
+.four-img-container img{
+    width: 100%;
 }
 
 
