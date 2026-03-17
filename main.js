@@ -12,4 +12,4 @@ nav.addEventListener("click", (e) => {
 
 window.addEventListener("click", () => {
     nav.classList.remove("active");
-});
+}); 
