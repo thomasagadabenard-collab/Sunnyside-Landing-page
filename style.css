@@ -1,26 +1,12 @@
-*{
+/* RESET */
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
-body{
-    max-width: 1500px;
-    font-family: "Barlow", sans-serif;
-    font-size: 18px;
-}
-
-header{
-    width: 100%;
-    height: 100vh;
-    position: relative;
-}*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-}
-
-body{
+/* BODY */
+body {
     max-width: 1500px;
     margin: 0 auto;
     font-family: "Barlow", sans-serif;
@@ -28,7 +14,7 @@ body{
 }
 
 /* HEADER */
-header{
+header {
     width: 100%;
     height: 100vh;
     position: relative;
@@ -37,74 +23,74 @@ header{
     background-position: center;
 }
 
-.mobile-header{
+/* MOBILE HEADER */
+.mobile-header {
     position: absolute;
     top: 0;
     left: 0;
-    right: 0;
     width: 100%;
     height: 100vh;
 }
 
-.top{
+.top {
     position: absolute;
     display: flex;
     justify-content: space-between;
     align-items: center;
     top: 20px;
-    right: 15px;
     left: 15px;
+    right: 15px;
 }
 
-.heading{
+.heading {
     display: flex;
-    justify-content: space-between; 
+    justify-content: space-between;
     align-items: center;
-    padding: 30px;  
+    padding: 30px;
 }
 
-.hamburger{
+.hamburger {
     cursor: pointer;
 }
 
-.heading-flex{
+.heading-flex {
     position: absolute;
-    top: 230px;
-    right: 20px;
+    top: 12em;
     left: 20px;
+    right: 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 40px;
 }
 
-.heading-flex h1{
+.heading-flex h1 {
     color: white;
     font-weight: bolder;
-    font-size: 2/5rem;
+    font-size: 2.5rem; /* corrected from "2/5rem" */
     text-align: center;
-    font-family: "Fraunces", sans-serif;
+    font-family: "Fraunces", serif;
 }
 
-/* NAV */
-.nav{
+/* NAVIGATION */
+.nav {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     position: fixed;
-    right: -100%;
     top: 80px;
+    right: -100%;
     width: 80%;
     height: 60vh;
     background: white;
     transition: all 0.3s ease;
     gap: 18px;
     padding: 40px 0;
-    z-index: 200; 
+    z-index: 200;
 }
 
-.nav::before{
+.nav::before {
     content: "";
     position: absolute;
     top: -20px;
@@ -115,14 +101,9 @@ header{
     border-bottom: 20px solid white;
 }
 
-.nav-a{
-    display: none;
-}
-
-.nav.active{
+.nav.active {
     right: 10%;
     left: 10%;
-
 }
 
 .nav a {
@@ -134,46 +115,51 @@ header{
     border-radius: 25px;
 }
 
-.nav a:hover{
+.nav a:hover {
     background: hsl(51, 100%, 49%);
 }
 
-.desktop-header{
+.nav-a {
     display: none;
 }
 
-@media (min-width: 768px){
-    .mobile-header{
+/* DESKTOP HEADER */
+.desktop-header {
+    display: none;
+}
+
+/* MEDIA QUERIES */
+@media (min-width: 768px) {
+    .mobile-header {
         display: none;
     }
 
-    .desktop-header{
+    .desktop-header {
         display: block;
         position: absolute;
         top: 0;
-        right: 0;
         left: 0;
         width: 100%;
         height: 100vh;
     }
 
-    .heading-flex{
-        top: 180px;
+    .heading-flex {
+        top: 10em;
     }
 
-    .heading-flex h1{
+    .heading-flex h1 {
         font-size: 2.4rem;
     }
 
-    .hamburger{
+    .hamburger {
         display: none;
     }
 
-    .nav{
+    .nav {
         display: none;
     }
 
-    .nav-a{
+    .nav-a {
         display: flex;
         flex-direction: row;
         justify-content: center;
@@ -182,12 +168,7 @@ header{
         margin-right: 20px;
     }
 
-    .nav-a :last-child{
-        color: black;
-        background: white;
-    }
-
-    .nav-a a{
+    .nav-a a {
         text-decoration: none;
         color: white;
         padding: 8px 18px;
@@ -195,16 +176,21 @@ header{
         transition: all ease-in-out 0.15s;
     }
 
-    .nav-a a:hover{
+    .nav-a a:hover {
         color: black;
         background: white;
     }
 
-    .nav-a :last-child:hover{
+    .nav-a :last-child {
+        color: black;
+        background: white;
+    }
+
+    .nav-a :last-child:hover {
         opacity: 0.8;
     }
 
-    .nav-a a:active{
+    .nav-a a:active {
         opacity: 0.4;
     }
 }
